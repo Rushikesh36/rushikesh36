@@ -52,7 +52,6 @@ I spent **3 years at WebMD** shipping healthcare platforms for **10M+ monthly us
 
 | | Right now |
 |:-:|:--|
-| 🔨 | Building **TaskPulse**, a real-time job-processing dashboard |
 | 📚 | Going deep on **system design & distributed systems** |
 | 🧩 | Practicing **DSA in Python** |
 | 🎯 | Looking for **backend / full-stack SWE roles in 2027** |
