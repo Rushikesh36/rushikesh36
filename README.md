@@ -66,7 +66,7 @@ class Rushikesh(Engineer):
 
     stack = {
         "backend": ["Node.js", "FastAPI"],
-        "infra":   ["Redis", "BullMQ", "AWS"],
+        "infra":   ["AWS", "Docker", "Redis"],
         "data":    ["MySQL", "Postgres", "DynamoDB"],
         "web":     ["Next.js", "React", "Vue"],
     }
@@ -112,7 +112,7 @@ class Rushikesh(Engineer):
 - Designed an **event-driven analytics pipeline** on AWS with **S3, EventBridge, SQS FIFO, Lambda and DynamoDB Streams**
 - Built **Demo Builder** for the Spectra product, selected for demo at **CES 2027**
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/BullMQ-E0234E?style=flat-square" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 
 </td>
 </tr>
@@ -195,27 +195,27 @@ class Rushikesh(Engineer):
 <table>
 <tr>
 <td align="right" width="130" valign="middle"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp" alt="Languages" /></td>
+<td><img src="https://skillicons.dev/icons?i=python,java,ts,js,cpp" alt="Languages" /><br/><code>Python</code> <code>Java</code> <code>TypeScript</code> <code>JavaScript</code> <code>C++</code> <code>SQL</code></td>
 </tr>
 <tr>
 <td align="right" width="130" valign="middle"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,prisma" alt="Backend" /><br/><img src="https://img.shields.io/badge/BullMQ-E0234E?style=flat-square" alt="BullMQ" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" /> <img src="https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white" alt="Pusher" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /></td>
-</tr>
-<tr>
-<td align="right" width="130" valign="middle"><b>Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,linux" alt="Cloud & DevOps" /><br/><img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="Lambda" /> <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="S3" /> <img src="https://img.shields.io/badge/SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white" alt="SQS" /> <img src="https://img.shields.io/badge/EventBridge-FF4F8B?style=flat-square&logo=amazonwebservices&logoColor=white" alt="EventBridge" /> <img src="https://img.shields.io/badge/API_Gateway-A166FF?style=flat-square&logo=amazonapigateway&logoColor=white" alt="API Gateway" /></td>
-</tr>
-<tr>
-<td align="right" width="130" valign="middle"><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Databases" /><br/><img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" /></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend" /><br/><code>Node.js</code> <code>Express.js</code> <code>FastAPI</code> <code>REST APIs</code> <code>Microservices</code> <code>Distributed Systems</code> <code>System Design</code></td>
 </tr>
 <tr>
 <td align="right" width="130" valign="middle"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,vue,html,css" alt="Frontend" /><br/><img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" /></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,vue" alt="Frontend" /><br/><code>React</code> <code>Next.js</code> <code>Vue.js</code> <code>HTML</code> <code>CSS</code></td>
 </tr>
 <tr>
-<td align="right" width="130" valign="middle"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,jest,webpack,vscode" alt="Tools" /></td>
+<td align="right" width="130" valign="middle"><b>Cloud & DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,linux" alt="Cloud & DevOps" /><br/><code>AWS</code> <code>Lambda</code> <code>S3</code> <code>SQS</code> <code>EventBridge</code> <code>API Gateway</code> <code>ECS</code> <code>Docker</code> <code>Terraform</code> <code>CI/CD</code> <code>Git</code></td>
+</tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,dynamodb,redis" alt="Databases" /><br/><code>PostgreSQL</code> <code>MySQL</code> <code>MongoDB</code> <code>DynamoDB</code> <code>Redis</code></td>
+</tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>AI & LLM</b></td>
+<td><code>LLM Applications</code> <code>RAG</code> <code>LangChain</code> <code>LangGraph</code> <code>OpenAI API</code></td>
 </tr>
 </table>
 
