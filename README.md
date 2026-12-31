@@ -13,11 +13,9 @@
 
 <!-- Primary actions -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/rushikesh-wani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:wani.ru@northeastern.edu"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
-  &nbsp;
-  <a href="https://github.com/rushikesh36?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_projects-6FA8DC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="All projects" /></a>
+  <a href="https://www.linkedin.com/in/rushikesh-wani/"><img src="./profile/buttons/linkedin.svg" height="54" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:wani.ru@northeastern.edu"><img src="./profile/buttons/email.svg" height="54" alt="Email me" /></a>
+  <a href="https://github.com/rushikesh36?tab=repositories"><img src="./profile/buttons/projects.svg" height="54" alt="Browse projects" /></a>
 </p>
 
 <!-- Status pills -->
@@ -102,7 +100,7 @@ class Rushikesh(Engineer):
 <table>
 <tr>
 <td width="84" align="center" valign="top">
-  <a href="https://www.originwirelessai.com/"><img src="https://www.google.com/s2/favicons?domain=originwirelessai.com&sz=128" width="56" height="56" alt="Origin Wireless AI logo" /></a>
+  <a href="https://www.originwirelessai.com/"><img src="https://www.originwirelessai.com/wp-content/uploads/2025/03/Origin-O-Black-300x300.png" width="56" height="56" alt="Origin Wireless AI logo" /></a>
 </td>
 <td valign="top">
 
@@ -115,40 +113,6 @@ class Rushikesh(Engineer):
 - Built **Demo Builder** for the Spectra product, selected for demo at **CES 2027**
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/BullMQ-E0234E?style=flat-square" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
-
-<details>
-<summary><b>🏗️ How these systems work (click to expand)</b></summary>
-<br/>
-
-**Fleet dashboard: polling without duplicate work**
-
-```mermaid
-flowchart LR
-    S[⏱️ Scheduler] --> Q[(Redis<br/>BullMQ queue)]
-    Q --> W1[Worker]
-    Q --> W2[Worker]
-    W1 -. acquire lock .-> L{{Redis lock}}
-    W2 -. acquire lock .-> L
-    W1 --> D[📡 Devices]
-    W1 --> DB[(MySQL<br/>via Prisma)]
-    W1 --> P[Pusher]
-    P --> UI[🖥️ Next.js dashboard]
-```
-
-**Upload analytics: event-driven on AWS**
-
-```mermaid
-flowchart LR
-    U[📤 Upload] --> S3[(S3)]
-    S3 --> EB[EventBridge]
-    EB --> SQS[SQS FIFO]
-    SQS --> L[λ Lambda]
-    L --> DDB[(DynamoDB)]
-    DDB --> ST[DynamoDB Streams]
-    ST --> A[📈 Analytics]
-```
-
-</details>
 
 </td>
 </tr>
@@ -210,7 +174,7 @@ flowchart LR
 </tr>
 <tr>
 <td width="84" align="center" valign="top">
-  <a href="https://mu.ac.in/"><img src="https://www.google.com/s2/favicons?domain=mu.ac.in&sz=128" width="56" height="56" alt="University of Mumbai logo" /></a>
+  <a href="https://mu.ac.in/"><img src="https://images.weserv.nl/?url=www.google.com/s2/favicons%3Fdomain%3Dmu.ac.in%26sz%3D128&w=112&h=112&fit=contain&cbg=white&bg=white" width="56" height="56" alt="University of Mumbai logo" /></a>
 </td>
 <td valign="top">
 
@@ -229,15 +193,31 @@ flowchart LR
 ## 🛠 Tech Stack
 
 <table>
-<tr><td align="right" width="130"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp" alt="Languages" /></td></tr>
-<tr><td align="right"><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,prisma" alt="Backend" /></td></tr>
-<tr><td align="right"><b>Cloud & DevOps</b></td><td><img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,linux" alt="Cloud" /></td></tr>
-<tr><td align="right"><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Databases" /></td></tr>
-<tr><td align="right"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,vue,html,css" alt="Frontend" /></td></tr>
-<tr><td align="right"><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,jest,webpack,vscode" alt="Tools" /></td></tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp" alt="Languages" /></td>
+</tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,prisma" alt="Backend" /><br/><img src="https://img.shields.io/badge/BullMQ-E0234E?style=flat-square" alt="BullMQ" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" /> <img src="https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white" alt="Pusher" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /></td>
+</tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>Cloud & DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?i=aws,gcp,firebase,docker,linux" alt="Cloud & DevOps" /><br/><img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="Lambda" /> <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="S3" /> <img src="https://img.shields.io/badge/SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white" alt="SQS" /> <img src="https://img.shields.io/badge/EventBridge-FF4F8B?style=flat-square&logo=amazonwebservices&logoColor=white" alt="EventBridge" /> <img src="https://img.shields.io/badge/API_Gateway-A166FF?style=flat-square&logo=amazonapigateway&logoColor=white" alt="API Gateway" /></td>
+</tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Databases" /><br/><img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" /></td>
+</tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,vue,html,css" alt="Frontend" /><br/><img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" /></td>
+</tr>
+<tr>
+<td align="right" width="130" valign="middle"><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,jest,webpack,vscode" alt="Tools" /></td>
+</tr>
 </table>
-
-<p align="center"><sub><b>Also:</b> BullMQ · Socket.io · Pusher · Lambda · SQS · EventBridge · DynamoDB · API Gateway · S3 · Chart.js · LangChain</sub></p>
 
 <br/>
 
@@ -253,7 +233,7 @@ Cloud security platform that unifies **SAST and pentest scanning**, compares fin
 
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" /> <img src="https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonapigateway&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 
-<a href="https://github.com/rushikesh36/unified-security-hub"><img src="https://img.shields.io/badge/View_code_→-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+<a href="https://github.com/rushikesh36/unified-security-hub"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -263,7 +243,7 @@ Full-stack learning management system with **quiz creation, auto-grading and pro
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 
-<a href="https://github.com/rushikesh36/kambaz-quiz"><img src="https://img.shields.io/badge/View_code_→-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+<a href="https://github.com/rushikesh36/kambaz-quiz"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
 
 </td>
 </tr>
@@ -275,7 +255,7 @@ Chrome extension (Manifest V3) that scrapes reviews across pages and runs **AI-p
 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
 
-<a href="https://github.com/rushikesh36/amazon-review-sentiment-analyzer"><img src="https://img.shields.io/badge/View_code_→-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+<a href="https://github.com/rushikesh36/amazon-review-sentiment-analyzer"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -285,7 +265,7 @@ Community platform with **Co-WIN vaccine tracking**, forums and location search,
 
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 
-<a href="https://github.com/rushikesh36/HelpCamp"><img src="https://img.shields.io/badge/View_code_→-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+<a href="https://github.com/rushikesh36/HelpCamp"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
 
 </td>
 </tr>
@@ -297,7 +277,7 @@ Business CRM with **billing, Google OAuth, Firestore sync and PDF invoice genera
 
 <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /> <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" />
 
-<a href="https://github.com/rushikesh36/Shree-Ganesh-Agency"><img src="https://img.shields.io/badge/View_code_→-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+<a href="https://github.com/rushikesh36/Shree-Ganesh-Agency"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -307,7 +287,7 @@ Real-estate SPA with **Firestore ↔ Google Sheets sync**, Cloud Functions maile
 
 <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /> <img src="https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 
-<a href="https://github.com/rushikesh36/guru-network-website"><img src="https://img.shields.io/badge/View_code_→-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+<a href="https://github.com/rushikesh36/guru-network-website"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
 
 </td>
 </tr>
@@ -378,9 +358,8 @@ Real-estate SPA with **Firestore ↔ Google Sheets sync**, Cloud Functions maile
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rushikesh-wani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:wani.ru@northeastern.edu"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/rushikesh-wani/"><img src="./profile/buttons/linkedin.svg" height="54" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:wani.ru@northeastern.edu"><img src="./profile/buttons/email.svg" height="54" alt="Email me" /></a>
 </p>
 
 <p align="center">
