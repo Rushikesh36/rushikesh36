@@ -110,7 +110,7 @@ class Rushikesh(Engineer):
 - Sole developer of an internal web platform for **WiFi-sensing AI** (motion, presence and fall detection), owning features end to end from product requirements to production
 - Built a real-time **device fleet dashboard** using **Redis + BullMQ** for polling, a **distributed lock** to prevent duplicate jobs, and **Pusher websockets** for live updates
 - Designed an **event-driven analytics pipeline** on AWS with **S3, EventBridge, SQS FIFO, Lambda and DynamoDB Streams**
-- Built **Demo Builder** for the Spectra product, selected for demo at **CES 2027**
+- Asked to build a product for **CES 2027**: a **real-time** experience where live **WiFi-sensing engines** work together to show end consumers meaningful results
 
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 
