@@ -123,7 +123,7 @@ class Rushikesh(Engineer):
 <td valign="top">
 
 ### WebMD
-**Software Engineer** &nbsp;·&nbsp; Jun 2022 – Aug 2025 &nbsp;·&nbsp; Mumbai, India
+**Software Engineer** &nbsp;·&nbsp; Sep 2022 – Aug 2025 &nbsp;·&nbsp; Mumbai, India
 
 - Migrated **Medscape.com** (10M+ users) from Vue 2 to Vue 3: **35% smaller bundles, 1.2s faster loads**
 - Implemented **SSR** for core pages, driving a **20% uplift in organic search traffic**
@@ -168,13 +168,13 @@ class Rushikesh(Engineer):
 ### Northeastern University
 **MS in Computer Science** · Khoury College &nbsp;·&nbsp; Boston, MA &nbsp;·&nbsp; Expected Dec 2027 &nbsp;·&nbsp; **GPA 4.00**
 
-`Algorithms` `Programming Design Paradigm` `Database Management Systems` `Web Development` `Cloud Computing` `Scalable Distributed Systems (Spring 2027)`
+`Algorithms` `Programming Design Paradigms` `Database Management Systems` `Web Development` `Cloud Computing` `Scalable Distributed Systems (Spring 2027)`
 
 </td>
 </tr>
 <tr>
 <td width="84" align="center" valign="top">
-  <a href="https://mu.ac.in/"><img src="https://images.weserv.nl/?url=www.google.com/s2/favicons%3Fdomain%3Dmu.ac.in%26sz%3D128&w=112&h=112&fit=contain&cbg=white&bg=white" width="56" height="56" alt="University of Mumbai logo" /></a>
+  <a href="https://mu.ac.in/"><img src="./profile/logos/mumbai.png" width="56" height="56" alt="University of Mumbai logo" /></a>
 </td>
 <td valign="top">
 
@@ -229,11 +229,11 @@ class Rushikesh(Engineer):
 <td width="50%" valign="top">
 
 #### 🛡️ Unified Security Hub
-Cloud security platform that unifies **SAST and pentest scanning**, compares findings and raises alerts. I built the auth layer, DynamoDB data model, API Gateway setup and the Next.js frontend.
+Cloud security platform that unifies **SAST and DAST scanning**, compares findings and raises alerts. I built the auth layer, DynamoDB data model, API Gateway setup and the Next.js frontend.
 
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" /> <img src="https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonapigateway&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
 
-<a href="https://github.com/rushikesh36/unified-security-hub"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
+<a href="https://github.com/rushikesh36/backend-cs6620"><img src="./profile/buttons/view-code.svg" height="42" alt="View code" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -299,7 +299,7 @@ Real-estate SPA with **Firestore ↔ Google Sheets sync**, Cloud Functions maile
 
 | Category | Projects |
 |----------|----------|
-| ☁️ **Cloud & Security** | [Unified Security Hub](https://github.com/rushikesh36/unified-security-hub) |
+| ☁️ **Cloud & Security** | [Security Hub Backend](https://github.com/rushikesh36/backend-cs6620) · [Security Hub Frontend](https://github.com/rushikesh36/cs6620-frontend) |
 | 🎓 **Learning Platforms** | [Kambaz LMS](https://github.com/rushikesh36/kambaz-quiz) · [Kambaz Frontend](https://github.com/rushikesh36/kambaz-next-js-app) · [Kambaz Server](https://github.com/rushikesh36/kambaz-node-server-app) · [Kambaz Quiz API](https://github.com/rushikesh36/kambaz-quiz-server-app) |
 | 📧 **Backend Services** | [GuruNetwork Mailer](https://github.com/rushikesh36/gurunetwork-automatic-mailer) · [Data Sync ETL](https://github.com/rushikesh36/gurunetwork-firestore-sheets-sync) · [LSWS Emailer](https://github.com/rushikesh36/lsws-emailer) · [Vaishnavi Mailer](https://github.com/rushikesh36/vaishnavi-separations-mailer) |
 | 🤖 **AI / ML** | [Sentiment Analyzer](https://github.com/rushikesh36/amazon-review-sentiment-analyzer) |
