@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/rushikesh-wani/"><img src="./profile/buttons/linkedin.svg" height="54" alt="Connect on LinkedIn" /></a>
   <a href="mailto:wani.ru@northeastern.edu"><img src="./profile/buttons/email.svg" height="54" alt="Email me" /></a>
-  <a href="https://github.com/rushikesh36?tab=repositories"><img src="./profile/buttons/projects.svg" height="54" alt="Browse projects" /></a>
+  <a href="https://github.com/rushikesh36?tab=repositories"><img src="./profile/buttons/github.svg" height="54" alt="GitHub repositories" /></a>
 </p>
 
 <!-- Status pills -->
@@ -360,6 +360,7 @@ Real-estate SPA with **Firestore ↔ Google Sheets sync**, Cloud Functions maile
 <p align="center">
   <a href="https://www.linkedin.com/in/rushikesh-wani/"><img src="./profile/buttons/linkedin.svg" height="54" alt="Connect on LinkedIn" /></a>
   <a href="mailto:wani.ru@northeastern.edu"><img src="./profile/buttons/email.svg" height="54" alt="Email me" /></a>
+  <a href="https://github.com/rushikesh36?tab=repositories"><img src="./profile/buttons/github.svg" height="54" alt="GitHub repositories" /></a>
 </p>
 
 <p align="center">
